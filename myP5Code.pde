@@ -11,7 +11,21 @@ void draw(){
   strokeWeight(1);
 
   //💡⬇️⬇️⬇️💡 Your Code For This Project Goes Here
-  
+  ball
+  ellipse(200,65,75,100);
+  ellipse(180,40,10,10); //left eye
+  ellipse(217,40,10,10); //right eye
+
+ //Middle Buttons
+ ellipse(200,185,5,5);
+ ellipse(200,145,5,5);
+
+ //Bottom Buttons
+ ellipse(200,270,5,5)
+ ellipse(200,310,5,5)
+ ellipse(200,350,5,5)
+
+
 
   
 
